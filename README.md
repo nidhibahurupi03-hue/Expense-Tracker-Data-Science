@@ -1,20 +1,24 @@
-# Expense Tracker App using Data Science
+# 💰 Expense Tracker App using Data Science
 
-## Overview
-Tracks and analyzes expenses using Python.
+## 📌 Overview
+This project helps track and analyze expenses using Python and Streamlit.
 
-## Features
-- Synthetic data generation
+## 🚀 Features
+- Expense tracking
 - Category analysis
 - Monthly trends
-- Visualizations
+- Budget tracking
+- Overspending alerts
+- Prediction
 
-## Tech Stack
-Python, Pandas, Matplotlib, Seaborn
+## 🛠 Tech Stack
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Streamlit
 
-## Run
-python main.py
-
-## Results
-- Spending insights
-- Charts
+## ▶️ How to Run
+```bash
+pip install -r requirements.txt
+streamlit run app.py
